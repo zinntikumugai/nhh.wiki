@@ -6,9 +6,3 @@ A.その通りです、(本来ならNoスケルトンHorse あれ?)
 今更変更するのも面倒なのでそのままやってしまいました。
 
 #インストール
-
-#Author
-zinntikumugai
-
-#Licence
-GPL v3.0
