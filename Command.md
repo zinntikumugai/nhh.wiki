@@ -1,4 +1,4 @@
-#Command
+#コマンド
 
 ###/nohonehose reload  
 プラグインをリロードします
