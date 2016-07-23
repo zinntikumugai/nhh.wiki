@@ -11,3 +11,4 @@ A.その通りです、(本来なら"NoスケルトンHorse" あれ?)
 
 #コマンド
 [コマンドはこちら](https://github.com/zinntikumugai/nhh/wiki/Command)
+[こちらも合わせると便利です](https://github.com/zinntikumugai/nhh/wiki/Aliases)
