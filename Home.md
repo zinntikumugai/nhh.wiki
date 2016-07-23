@@ -10,5 +10,5 @@ A.その通りです、(本来なら"NoスケルトンHorse" あれ?)
 2. PluginフォルダにDLしたファイルを保存
 
 #コマンド
-[コマンドはこちら](https://github.com/zinntikumugai/nhh/wiki/Command)
+[コマンドはこちら](https://github.com/zinntikumugai/nhh/wiki/Command)  
 [こちらも合わせると便利です](https://github.com/zinntikumugai/nhh/wiki/Aliases)
