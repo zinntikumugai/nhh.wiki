@@ -7,3 +7,4 @@ A.その通りです、(本来ならNoスケルトンHorse あれ?)
 
 #インストール
 #コマンド
+[コマンドはこちら](https://github.com/zinntikumugai/nhh/wiki/Command)
